@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NEXCHANGE | Currency Converter</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <header class="navbar">
+        <div class="logo">
+            <span class="logo-icon">N</span>
+            <h2>NEXCHANGE</h2>
+        </div>
+
+        <nav>
+            <a href="#converter">Converter</a>
+            <a href="#history">History</a>
+        </nav>
+
+        <div class="status">
+            <span class="status-dot"></span>
+            Live Exchange
+        </div>
+    </header>
+
+
+    <!-- Main Content -->
+    <main class="container">
+
+        <section class="hero">
+            <span class="subtitle">SMART CURRENCY EXCHANGE</span>
+
+            <h1>Convert currencies.<br>
+                <span>Explore the world.</span>
+            </h1>
+
+            <p>
+                Fast, simple and reliable currency conversion
+                with updated exchange rates.
+            </p>
+        </section>
+
+
+        <!-- Currency Converter -->
+        <section class="converter-card" id="converter">
+
+            <div class="card-header">
+                <div>
+                    <h2>Currency Converter</h2>
+                    <p>Convert your money instantly</p>
+                </div>
+
+<div class="rates-actions">
+    <span class="live-badge">● LIVE</span>
+
+    <button id="refreshRates" class="refresh-button">
+        ↻ Refresh
+    </button>
+</div>            </div>
+
+<p id="lastUpdated" class="last-updated">
+    Waiting for update...
+</p>
+            <!-- Amount -->
+            <div class="input-group">
+                <label for="amount">AMOUNT</label>
+                <input
+                    type="number"
+                    id="amount"
+                    value="100"
+                    min="0"
+                    placeholder="Enter amount">
+            </div>
+
+
+            <!-- Currency Selection -->
+            
+<!-- Currency Selection -->
+<div class="currency-row">
+
+    <!-- FROM CURRENCY -->
+    <div class="currency-box">
+
+        <label for="fromSearch">FROM</label>
+
+        <input
+            type="search"
+            id="fromSearch"
+            class="currency-search"
+            placeholder="🔍 Search currency..."
+            autocomplete="off">
+
+        <select id="fromCurrency">
+            <option value="USD" selected>🇺🇸 USD - US Dollar</option>
+            <option value="EUR">🇪🇺 EUR - Euro</option>
+            <option value="TND">🇹🇳 TND - Tunisian Dinar</option>
+            <option value="GBP">🇬🇧 GBP - British Pound</option>
+            <option value="JPY">🇯🇵 JPY - Japanese Yen</option>
+            <option value="CAD">🇨🇦 CAD - Canadian Dollar</option>
+            <option value="AUD">🇦🇺 AUD - Australian Dollar</option>
+            <option value="CHF">🇨🇭 CHF - Swiss Franc</option>
+            <option value="CNY">🇨🇳 CNY - Chinese Yuan</option>
+            <option value="MAD">🇲🇦 MAD - Moroccan Dirham</option>
+            <option value="DZD">🇩🇿 DZD - Algerian Dinar</option>
+            <option value="SAR">🇸🇦 SAR - Saudi Riyal</option>
+            <option value="AED">🇦🇪 AED - UAE Dirham</option>
+            <option value="QAR">🇶🇦 QAR - Qatari Riyal</option>
+            <option value="KWD">🇰🇼 KWD - Kuwaiti Dinar</option>
+            <option value="EGP">🇪🇬 EGP - Egyptian Pound</option>
+            <option value="TRY">🇹🇷 TRY - Turkish Lira</option>
+            <option value="INR">🇮🇳 INR - Indian Rupee</option>
+            <option value="BRL">🇧🇷 BRL - Brazilian Real</option>
+            <option value="MXN">🇲🇽 MXN - Mexican Peso</option>
+            <option value="SGD">🇸🇬 SGD - Singapore Dollar</option>
+            <option value="HKD">🇭🇰 HKD - Hong Kong Dollar</option>
+            <option value="SEK">🇸🇪 SEK - Swedish Krona</option>
+            <option value="NOK">🇳🇴 NOK - Norwegian Krone</option>
+            <option value="DKK">🇩🇰 DKK - Danish Krone</option>
+            <option value="PLN">🇵🇱 PLN - Polish Zloty</option>
+            <option value="ZAR">🇿🇦 ZAR - South African Rand</option>
+            <option value="KRW">🇰🇷 KRW - South Korean Won</option>
+            <option value="NZD">🇳🇿 NZD - New Zealand Dollar</option>
+            <option value="THB">🇹🇭 THB - Thai Baht</option>
+        </select>
+
+    </div>
+
+
+    <!-- SWAP BUTTON -->
+    <button class="swap-button" id="swapButton"
+            type="button" aria-label="Swap currencies">
+        ⇅
+    </button>
+
+
+    <!-- TO CURRENCY -->
+    <div class="currency-box">
+
+        <label for="toSearch">TO</label>
+
+        <input
+            type="search"
+            id="toSearch"
+            class="currency-search"
+            placeholder="🔍 Search currency..."
+            autocomplete="off">
+
+        <select id="toCurrency">
+            <option value="USD">🇺🇸 USD - US Dollar</option>
+            <option value="EUR" selected>🇪🇺 EUR - Euro</option>
+            <option value="TND">🇹🇳 TND - Tunisian Dinar</option>
+            <option value="GBP">🇬🇧 GBP - British Pound</option>
+            <option value="JPY">🇯🇵 JPY - Japanese Yen</option>
+            <option value="CAD">🇨🇦 CAD - Canadian Dollar</option>
+            <option value="AUD">🇦🇺 AUD - Australian Dollar</option>
+            <option value="CHF">🇨🇭 CHF - Swiss Franc</option>
+            <option value="CNY">🇨🇳 CNY - Chinese Yuan</option>
+            <option value="MAD">🇲🇦 MAD - Moroccan Dirham</option>
+            <option value="DZD">🇩🇿 DZD - Algerian Dinar</option>
+            <option value="SAR">🇸🇦 SAR - Saudi Riyal</option>
+            <option value="AED">🇦🇪 AED - UAE Dirham</option>
+            <option value="QAR">🇶🇦 QAR - Qatari Riyal</option>
+            <option value="KWD">🇰🇼 KWD - Kuwaiti Dinar</option>
+            <option value="EGP">🇪🇬 EGP - Egyptian Pound</option>
+            <option value="TRY">🇹🇷 TRY - Turkish Lira</option>
+            <option value="INR">🇮🇳 INR - Indian Rupee</option>
+            <option value="BRL">🇧🇷 BRL - Brazilian Real</option>
+            <option value="MXN">🇲🇽 MXN - Mexican Peso</option>
+            <option value="SGD">🇸🇬 SGD - Singapore Dollar</option>
+            <option value="HKD">🇭🇰 HKD - Hong Kong Dollar</option>
+            <option value="SEK">🇸🇪 SEK - Swedish Krona</option>
+            <option value="NOK">🇳🇴 NOK - Norwegian Krone</option>
+            <option value="DKK">🇩🇰 DKK - Danish Krone</option>
+            <option value="PLN">🇵🇱 PLN - Polish Zloty</option>
+            <option value="ZAR">🇿🇦 ZAR - South African Rand</option>
+            <option value="KRW">🇰🇷 KRW - South Korean Won</option>
+            <option value="NZD">🇳🇿 NZD - New Zealand Dollar</option>
+            <option value="THB">🇹🇭 THB - Thai Baht</option>
+        </select>
+
+    </div>
+
+</div>
+
+
+
+            <!-- Convert Button -->
+            <button class="convert-button" id="convertButton"
+                    type="button">
+                Convert Currency →
+            </button>
+
+
+            <!-- Result -->
+            <div class="result-box">
+                <p>CONVERTED AMOUNT</p>
+
+                <h1 id="result">--.--</h1>
+
+                <span id="resultCurrency">EUR</span>
+
+                <div class="exchange-rate" id="exchangeRate">
+                    Enter an amount to start
+                </div>
+            </div>
+
+        </section>
+
+<!-- POPULAR EXCHANGE RATES -->
+
+<section class="popular-section" id="popularRates">
+
+    <div class="popular-header">
+        <div>
+            <h2>Popular Exchange Rates</h2>
+            <p>Live rates for popular currency pairs</p>
+        </div>
+
+        <span class="live-badge">● LIVE</span>
+    </div>
+
+    <div class="rates-grid">
+
+        <!-- USD TO EUR -->
+        <div class="rate-card">
+            <div class="rate-pair">
+                <span>🇺🇸 USD</span>
+                <span>→</span>
+                <span>🇪🇺 EUR</span>
+            </div>
+
+            <h3 id="rate-usd-eur">Loading...</h3>
+            <p>US Dollar to Euro</p>
+        </div>
+
+        <!-- USD TO TND -->
+        <div class="rate-card">
+            <div class="rate-pair">
+                <span>🇺🇸 USD</span>
+                <span>→</span>
+                <span>🇹🇳 TND</span>
+            </div>
+
+            <h3 id="rate-usd-tnd">Loading...</h3>
+            <p>US Dollar to Tunisian Dinar</p>
+        </div>
+
+        <!-- EUR TO GBP -->
+        <div class="rate-card">
+            <div class="rate-pair">
+                <span>🇪🇺 EUR</span>
+                <span>→</span>
+                <span>🇬🇧 GBP</span>
+            </div>
+
+            <h3 id="rate-eur-gbp">Loading...</h3>
+            <p>Euro to British Pound</p>
+        </div>
+
+        <!-- USD TO JPY -->
+        <div class="rate-card">
+            <div class="rate-pair">
+                <span>🇺🇸 USD</span>
+                <span>→</span>
+                <span>🇯🇵 JPY</span>
+            </div>
+
+            <h3 id="rate-usd-jpy">Loading...</h3>
+            <p>US Dollar to Japanese Yen</p>
+        </div>
+
+    </div>
+
+</section>
+        <!-- History -->
+        <section class="history-section" id="history">
+            <div class="history-header">
+                <h2>Recent Conversions</h2>
+                <button id="clearHistory" type="button">
+                    Clear History
+                </button>
+            </div>
+
+            <div id="historyList">
+                <p>No conversions yet.</p>
+            </div>
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 NEXCHANGE. Built with HTML, CSS & JavaScript.</p>
+    </footer>
+
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>

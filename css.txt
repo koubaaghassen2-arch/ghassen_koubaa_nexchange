@@ -1,0 +1,663 @@
+/* =================================
+   NEXCHANGE - DARK PREMIUM DESIGN
+================================= */
+
+/* 1. GENERAL SETTINGS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #0B1120;
+    color: #FFFFFF;
+    min-height: 100vh;
+    line-height: 1.6;
+}
+
+/* 2. NAVBAR */
+
+.navbar {
+    width: 100%;
+    padding: 22px 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid #202B40;
+    background: #0B1120;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo-icon {
+    width: 42px;
+    height: 42px;
+    background: #64D6BE;
+    color: #0B1120;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 12px;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.logo h2 {
+    font-size: 21px;
+    letter-spacing: 1px;
+}
+
+nav {
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    color: #AAB5C8;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #64D6BE;
+}
+
+.status {
+    color: #64D6BE;
+    font-size: 13px;
+}
+
+.status-dot {
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    background: #64D6BE;
+    border-radius: 50%;
+    margin-right: 6px;
+    box-shadow: 0 0 10px #64D6BE;
+}
+
+/* 3. MAIN CONTAINER */
+
+.container {
+    max-width: 1100px;
+    margin: auto;
+    padding: 70px 25px;
+}
+
+/* 4. HERO SECTION */
+
+.hero {
+    text-align: center;
+    margin-bottom: 45px;
+    animation: fadeIn 1s ease;
+}
+
+.subtitle {
+    color: #64D6BE;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.hero h1 {
+    font-size: 48px;
+    line-height: 1.2;
+    margin: 20px 0;
+}
+
+.hero h1 span {
+    color: #64D6BE;
+}
+
+.hero p {
+    color: #94A3B8;
+    font-size: 16px;
+}
+
+/* 5. CONVERTER CARD */
+
+.converter-card {
+    max-width: 620px;
+    margin: auto;
+    padding: 35px;
+    background: #151F32;
+    border: 1px solid #293750;
+    border-radius: 22px;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+    animation: slideUp 0.8s ease;
+}
+
+.card-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 30px;
+}
+
+.card-header h2 {
+    font-size: 23px;
+}
+
+.card-header p {
+    color: #94A3B8;
+    font-size: 13px;
+}
+
+.live-badge {
+    color: #64D6BE;
+    background: rgba(100,214,190,0.1);
+    padding: 7px 13px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: bold;
+}
+
+/* 6. AMOUNT INPUT */
+
+.input-group {
+    margin-bottom: 25px;
+}
+
+.input-group label,
+.currency-box label {
+    display: block;
+    color: #94A3B8;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 1.5px;
+    margin-bottom: 10px;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 17px;
+    background: #0D1728;
+    border: 1px solid #33435D;
+    border-radius: 12px;
+    color: white;
+    font-size: 24px;
+    outline: none;
+    transition: 0.3s;
+}
+
+.input-group input:focus {
+    border-color: #64D6BE;
+    box-shadow: 0 0 12px rgba(100,214,190,0.15);
+}
+
+/* 7. CURRENCY SELECTION */
+
+.currency-row {
+    display: flex;
+    align-items: end;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.currency-box {
+    flex: 1;
+}
+
+.currency-box select {
+    width: 100%;
+    padding: 15px 10px;
+    background: #0D1728;
+    border: 1px solid #33435D;
+    border-radius: 12px;
+    color: white;
+    font-size: 14px;
+    cursor: pointer;
+    outline: none;
+}
+
+.currency-box select:focus {
+    border-color: #64D6BE;
+}
+
+.currency-box select option {
+    background: #151F32;
+    color: white;
+}
+
+/* 8. SWAP BUTTON */
+
+.swap-button {
+    width: 45px;
+    height: 45px;
+    border: 1px solid #64D6BE;
+    border-radius: 12px;
+    background: rgba(100,214,190,0.1);
+    color: #64D6BE;
+    font-size: 24px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.swap-button:hover {
+    background: #64D6BE;
+    color: #0B1120;
+    transform: rotate(180deg);
+}
+
+/* 9. CONVERT BUTTON */
+
+.convert-button {
+    width: 100%;
+    padding: 17px;
+    background: #64D6BE;
+    color: #0B1120;
+    border: none;
+    border-radius: 12px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.convert-button:hover {
+    background: #83EBD5;
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(100,214,190,0.2);
+}
+
+.convert-button:active {
+    transform: scale(0.98);
+}
+
+/* 10. RESULT BOX */
+
+.result-box {
+    margin-top: 25px;
+    padding: 25px;
+    background: #0D1728;
+    border: 1px solid #293750;
+    border-radius: 15px;
+    text-align: center;
+}
+
+.result-box p {
+    color: #94A3B8;
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+.result-box h1 {
+    color: #64D6BE;
+    font-size: 38px;
+    margin: 10px 0;
+    overflow-wrap: anywhere;
+}
+
+#resultCurrency {
+    color: #FFFFFF;
+    font-weight: bold;
+}
+
+.exchange-rate {
+    color: #94A3B8;
+    font-size: 12px;
+    margin-top: 15px;
+}
+
+/* 11. HISTORY SECTION */
+
+.history-section {
+    max-width: 620px;
+    margin: 45px auto 0;
+}
+
+.history-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.history-header h2 {
+    font-size: 21px;
+}
+
+.history-header button {
+    background: transparent;
+    border: none;
+    color: #64D6BE;
+    cursor: pointer;
+    font-size: 13px;
+}
+
+#historyList {
+    padding: 20px;
+    background: #151F32;
+    border: 1px solid #293750;
+    border-radius: 14px;
+    color: #94A3B8;
+}
+
+/* 12. FOOTER */
+
+footer {
+    text-align: center;
+    padding: 25px;
+    border-top: 1px solid #202B40;
+    color: #64748B;
+    font-size: 12px;
+}
+
+/* 13. ANIMATIONS */
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* 14. RESPONSIVE DESIGN */
+
+@media (max-width: 650px) {
+
+    .navbar {
+        padding: 18px 5%;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .logo h2 {
+        font-size: 17px;
+    }
+
+    nav {
+        gap: 15px;
+    }
+
+    .status {
+        font-size: 11px;
+    }
+
+    .container {
+        padding: 45px 15px;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .hero p {
+        font-size: 14px;
+    }
+
+    .converter-card {
+        padding: 22px 16px;
+    }
+
+    .currency-row {
+        gap: 8px;
+    }
+
+    .currency-box select {
+        font-size: 12px;
+        padding: 13px 5px;
+    }
+
+    .swap-button {
+        width: 38px;
+        height: 42px;
+    }
+
+    .result-box h1 {
+        font-size: 30px;
+    }
+
+    .history-header h2 {
+        font-size: 17px;
+    }
+}
+
+@media (max-width: 380px) {
+    .navbar {
+        justify-content: center;
+    }
+
+    .hero h1 {
+        font-size: 29px;
+    }
+
+    .card-header h2 {
+        font-size: 19px;
+    }
+}
+
+/* CURRENCY SEARCH */
+
+.currency-search {
+    width: 100%;
+    padding: 11px 12px;
+    margin-bottom: 9px;
+    background: #0D1728;
+    border: 1px solid #293750;
+    border-radius: 9px;
+    color: white;
+    font-size: 12px;
+    outline: none;
+    transition: 0.3s;
+}
+
+.currency-search::placeholder {
+    color: #64748B;
+}
+
+.currency-search:focus {
+    border-color: #64D6BE;
+    box-shadow: 0 0 10px rgba(100,214,190,0.12);
+}
+
+/* =====================================
+   15. POPULAR EXCHANGE RATES
+===================================== */
+
+.popular-section {
+    max-width: 900px;
+    margin: 55px auto 0;
+    animation: fadeIn 1s ease;
+}
+
+/* Section Header */
+
+.popular-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 22px;
+}
+
+.popular-header h2 {
+    font-size: 22px;
+    margin-bottom: 4px;
+}
+
+.popular-header p {
+    color: #94A3B8;
+    font-size: 13px;
+}
+
+/* Rates Grid */
+
+.rates-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+}
+
+/* Individual Rate Card */
+
+.rate-card {
+    padding: 23px;
+    background: #151F32;
+    border: 1px solid #293750;
+    border-radius: 16px;
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Hover Effect */
+
+.rate-card:hover {
+    transform: translateY(-5px);
+    border-color: #64D6BE;
+    box-shadow: 0 12px 30px rgba(100,214,190,0.08);
+}
+
+/* Currency Pair */
+
+.rate-pair {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #FFFFFF;
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 18px;
+}
+
+.rate-pair span:nth-child(2) {
+    color: #64D6BE;
+    font-size: 18px;
+}
+
+/* Exchange Rate Number */
+
+.rate-card h3 {
+    color: #64D6BE;
+    font-size: 27px;
+    margin-bottom: 5px;
+    overflow-wrap: anywhere;
+}
+
+/* Description */
+
+.rate-card p {
+    color: #94A3B8;
+    font-size: 12px;
+}
+
+/* Loading Animation */
+
+.rate-card h3:empty::after {
+    content: "Loading...";
+    color: #64748B;
+}
+
+/* 16. POPULAR RATES RESPONSIVE */
+
+@media (max-width: 650px) {
+
+    .popular-section {
+        margin-top: 40px;
+    }
+
+    .popular-header h2 {
+        font-size: 19px;
+    }
+
+    .popular-header p {
+        font-size: 11px;
+    }
+
+    .rates-grid {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .rate-card {
+        padding: 20px;
+    }
+
+    .rate-card h3 {
+        font-size: 24px;
+    }
+
+}
+
+@media (min-width: 651px) and (max-width: 900px) {
+
+    .rates-grid {
+        gap: 12px;
+    }
+
+}
+/* =====================================
+   16. REFRESH POPULAR RATES
+===================================== */
+
+.rates-actions {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.refresh-button {
+    background: #1D2B40;
+    color: #64D6BE;
+    border: 1px solid #293750;
+    padding: 9px 14px;
+    border-radius: 9px;
+    cursor: pointer;
+    font-size: 12px;
+    transition: 0.3s ease;
+}
+
+.refresh-button:hover {
+    background: #64D6BE;
+    color: #0B1120;
+    transform: translateY(-2px);
+}
+
+.refresh-button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+    transform: none;
+}
+
+.last-updated {
+    color: #64748B;
+    font-size: 11px;
+    text-align: right;
+    margin-top: 12px;
+}
+
+@media (max-width: 650px) {
+    .rates-actions {
+        gap: 7px;
+    }
+
+    .refresh-button {
+        padding: 8px 10px;
+        font-size: 11px;
+    }
+}
